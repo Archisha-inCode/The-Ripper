@@ -1,7 +1,7 @@
-//build tasks
-//1. to build the engine
-//2. to build the test bed
-//3. to build everything else
+/*build tasks
+1. to build the engine
+2. to build the test bed
+3. to build everything else*/
 
 {
     "tasks": [
