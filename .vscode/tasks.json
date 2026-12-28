@@ -1,0 +1,63 @@
+//build tasks
+//1. to build the engine
+//2. to build the test bed
+//3. to build everything else
+
+{
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Build Engine",
+            "windows": {
+                "command": "${workspaceFolder}/engine/build.bat"
+            },
+            "linux": {
+                "command": "${workspaceFolder}/engine/build.sh"
+            },
+            "options": {
+                "cwd": "${workspaceFolder}/engine"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+        },
+        {
+            "type": "shell",
+            "label": "Build Testbed",
+            "windows": {
+                "command": "${workspaceFolder}/testbed/build.bat"
+            },
+            "linux": {
+                "command": "${workspaceFolder}/testbed/build.sh"
+            },
+            "options": {
+                "cwd": "${workspaceFolder}/testbed"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build"
+        },
+        {
+            "type": "shell",
+            "label": "Build Everything",
+            "windows": {
+                "command": "${workspaceFolder}/build-all.bat",
+            },
+            "linux": {
+                "command": "${workspaceFolder}/build-all.sh",
+            },
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ],
+    "version": "2.0.0"
+}
