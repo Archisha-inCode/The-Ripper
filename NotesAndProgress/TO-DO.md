@@ -1,0 +1,2 @@
+-Run the tests on windows once to check whether everything works properly on windows  
+-Install and set up the SDK files for VULKAN (for both windows and linux)  
